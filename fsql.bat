@@ -1,0 +1,1 @@
+"C:\Program Files\Java\jdk-21.0.4+7\bin\java" -jar target\maven-utility-belt.jar -fsql
